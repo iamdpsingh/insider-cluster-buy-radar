@@ -1,4 +1,4 @@
-# 18 — Insider Cluster Buy Radar
+# 18 — Insider Cluster-Buy Radar
 
 Cited Form 4 purchase clusters with explicit disclosure and amendment handling.
 

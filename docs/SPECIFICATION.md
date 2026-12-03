@@ -1,4 +1,4 @@
-# Insider Cluster Buy Radar — local v0.1 contract
+# Insider Cluster-Buy Radar — local v0.1 contract
 
 Action `ingest` accepts metadata plus Form 4/4-A ownership XML and requires an explicit `currency: USD` price convention. `INSIDER_ROOT` selects private immutable state. Metadata and knowledge-time behavior follow the disclosed ledger contract: accession/entity/period/available_at/source_url, actual local capture, exact duplicate replay, checksum validation and explicit unbranched amendment parents. This component permits replacement amendments only; partial Form 4 amendment merging is outside v0.1.
 
